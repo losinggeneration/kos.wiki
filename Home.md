@@ -1,0 +1,1 @@
+This was an early svn to git repo that pre-dated the official project moving to git. The [official repo](/KallistiOS/KallistiOS) should be used instead.
